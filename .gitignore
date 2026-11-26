@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# PyInstaller / Inno Setup – Builds werden als GitHub-Release veröffentlicht
+build/
+dist/
+
+# Lokales
+logs/*.log
+.streamlit/secrets.toml
+.env

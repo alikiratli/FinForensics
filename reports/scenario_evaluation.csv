@@ -1,0 +1,6 @@
+﻿scenario_label,total,detected,detection_rate
+CHAIN_TRANSFER,4,4,1.0
+HIGH_VALUE,10,10,1.0
+MANY_SMALL_PAYMENTS,20,20,1.0
+MANY_TO_ONE,20,20,1.0
+REPEATED_AMOUNT,8,8,1.0

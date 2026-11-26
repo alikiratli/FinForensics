@@ -1,0 +1,10 @@
+# Analyse und Dashboard
+pandas>=3.1
+openpyxl>=3.1
+streamlit>=1.67
+altair>=6.3
+neo4j>=6.4
+
+# Nur für den Desktop-Build (Windows-EXE)
+pyinstaller>=6.22
+pywebview>=6.2
