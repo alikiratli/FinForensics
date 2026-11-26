@@ -169,3 +169,7 @@ docs/screenshots/        Bildschirmfotos
 
 Python 3.13 · pandas · Neo4j / Cypher · Streamlit · Altair · Graphviz ·
 PyInstaller · pywebview · Inno Setup
+
+## Lizenz
+
+[MIT](LICENSE) © 2026 Ali Kiratli
